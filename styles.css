@@ -1,0 +1,39 @@
+h1{
+    color: black;
+    text-align: center;
+    
+}
+.exclusive{
+    color: papayawhip;
+    text-align: justify;
+}
+.boton-rojo { background-color: red; color: white; }
+
+ body {
+    background-image: url(https://res.cloudinary.com/doset1424/image/upload/q_auto/f_auto/v1778791491/premium_photo-1711031505781-2a45c879ceac_s7fqck.avif);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+     min-height: 100vh;
+  margin: 0;
+}
+.boton-flotante {
+  position: fixed;
+  bottom: 20px;       /* Distancia desde la parte inferior */
+  right: 20px;        /* Distancia desde la derecha */
+  background-color: #8a2be2; /* Color morado a juego con tu árbol */
+  color: #ffffff;     /* Texto blanco */
+  padding: 15px 25px; /* Tamaño del botón */
+  border-radius: 50px; /* Bordes completamente redondeados */
+  text-decoration: none; /* Quita el subrayado del enlace */
+  font-weight: bold;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.3); /* Sombra para darle profundidad */
+  z-index: 1000;      /* Asegura que siempre quede por encima del fondo y textos */
+  transition: 0.3s;   /* Suaviza la animación de interacción */
+}
+
+/* Efecto al pasar el cursor por encima */
+.boton-flotante:hover {
+  background-color: #c71585; /* Cambia a rosa fuerte (como las flores de abajo) */
+  transform: translateY(-3px); /* Sube ligeramente */
+}
